@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meta Ads para Traumatólogos | 20-30 Pacientes Nuevos al Mes</title>
+    <meta name="description" content="Ayudamos a traumatólogos en práctica privada a conseguir 20-30 pacientes nuevos cada mes con Meta Ads. Garantía de 12 consultas en 60 días.">
+    <style>
+        /* Reset y Base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --azul: #0066CC;
+            --azul-dark: #0052a3;
+            --verde: #00C853;
+            --verde-dark: #00a344;
+            --rojo: #E53935;
+            --rojo-light: #ffebee;
+            --verde-light: #e8f5e9;
+            --gris-light: #f5f5f5;
+            --gris: #666;
+            --negro: #222;
+            --blanco: #fff;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: var(--negro);
+            background: var(--blanco);
+        }
+
+        /* Utilidades */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 60px 0;
+        }
+
+        h1, h2, h3 {
+            line-height: 1.2;
+        }
+
+        h1 {
+            font-size: clamp(1.8rem, 5vw, 2.8rem);
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-size: clamp(1.5rem, 4vw, 2.2rem);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 18px 40px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+            text-align: center;
+        }
+
+        .btn-azul {
+            background: var(--azul);
+            color: var(--blanco);
+        }
+
+        .btn-azul:hover {
+            background: var(--azul-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(0, 102, 204, 0.4);
+        }
+
+        .btn-verde {
+            background: var(--verde);
+            color: var(--blanco);
+        }
+
+        .btn-verde:hover {
+            background: var(--verde-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(0, 200, 83, 0.4);
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(135deg, #f8fafc 0%, #e8f4fd 100%);
+            padding: 80px 0 60px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            color: var(--negro);
+            max-width: 900px;
+            margin: 0 auto 25px;
+        }
+
+        .hero-subheadline {
+            font-size: clamp(1rem, 2.5vw, 1.25rem);
+            color: var(--gris);
+            max-width: 750px;
+            margin: 0 auto 35px;
+        }
+
+        .hero-subheadline strong {
+            color: var(--negro);
+        }
+
+        .hero .btn {
+            margin-bottom: 30px;
+        }
+
+        .trust-badges {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px 30px;
+            font-size: 0.95rem;
+        }
+
+        .trust-badge {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--gris);
+        }
+
+        .trust-badge .check {
+            color: var(--verde);
+            font-weight: bold;
+        }
+
+        /* PROBLEMA */
+        .problema {
+            background: var(--blanco);
+        }
+
+        .problema h2 {
+            color: var(--negro);
+        }
+
+        .dolor-list {
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+
+        .dolor-item {
+            background: var(--rojo-light);
+            padding: 18px 20px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+            border-left: 4px solid var(--rojo);
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .dolor-item .x {
+            color: var(--rojo);
+            font-weight: bold;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .dolor-item p {
+            margin: 0;
+            color: #333;
+        }
+
+        .problema-cierre {
+            text-align: center;
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--azul);
+            margin-top: 30px;
+        }
+
+        /* SOLUCIÓN */
+        .solucion {
+            background: var(--gris-light);
+        }
+
+        .solucion-text {
+            max-width: 750px;
+            margin: 0 auto 40px;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        .solucion-text p {
+            margin-bottom: 20px;
+        }
+
+        .diagrama {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            align-items: center;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .diagrama-paso {
+            background: var(--blanco);
+            padding: 15px 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            text-align: center;
+            font-size: 0.95rem;
+            min-width: 140px;
+        }
+
+        .diagrama-paso .emoji {
+            font-size: 1.5rem;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .diagrama-flecha {
+            font-size: 1.5rem;
+            color: var(--azul);
+        }
+
+        @media (max-width: 768px) {
+            .diagrama {
+                flex-direction: column;
+            }
+            .diagrama-flecha {
+                transform: rotate(90deg);
+            }
+        }
+
+        /* CÓMO FUNCIONA */
+        .como-funciona {
+            background: var(--blanco);
+        }
+
+        .pasos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .paso-card {
+            background: var(--gris-light);
+            padding: 30px 25px;
+            border-radius: 12px;
+            border-top: 4px solid var(--azul);
+        }
+
+        .paso-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            color: var(--azul);
+        }
+
+        .paso-card h3 .emoji {
+            font-size: 1.3rem;
+            margin-right: 8px;
+        }
+
+        .paso-card ul {
+            list-style: none;
+            font-size: 0.95rem;
+            color: var(--gris);
+        }
+
+        .paso-card ul li {
+            margin-bottom: 8px;
+            padding-left: 15px;
+            position: relative;
+        }
+
+        .paso-card ul li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--azul);
+        }
+
+        /* QUÉ INCLUYE */
+        .que-incluye {
+            background: var(--gris-light);
+        }
+
+        .incluye-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .incluye-si, .incluye-no {
+            background: var(--blanco);
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        .incluye-si {
+            border-top: 4px solid var(--verde);
+        }
+
+        .incluye-no {
+            border-top: 4px solid var(--rojo);
+        }
+
+        .incluye-si h3, .incluye-no h3 {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .incluye-si h3 {
+            color: var(--verde-dark);
+        }
+
+        .incluye-no h3 {
+            color: var(--rojo);
+        }
+
+        .incluye-list {
+            list-style: none;
+        }
+
+        .incluye-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .incluye-list li:last-child {
+            border-bottom: none;
+        }
+
+        .incluye-list .icon {
+            flex-shrink: 0;
+            font-size: 1.1rem;
+        }
+
+        .incluye-si .icon {
+            color: var(--verde);
+        }
+
+        .incluye-no .icon {
+            color: var(--rojo);
+        }
+
+        /* GARANTÍA */
+        .garantia {
+            background: var(--blanco);
+        }
+
+        .garantia-content {
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .garantia-badge {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+
+        .garantia-box {
+            background: var(--verde-light);
+            border: 2px solid var(--verde);
+            border-radius: 12px;
+            padding: 30px;
+            margin: 30px 0;
+        }
+
+        .garantia-box p {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--verde-dark);
+            margin: 0;
+        }
+
+        .garantia-detalles {
+            text-align: left;
+            max-width: 500px;
+            margin: 30px auto;
+        }
+
+        .garantia-detalles h4 {
+            margin-bottom: 15px;
+        }
+
+        .garantia-detalles ul {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .garantia-detalles li {
+            padding: 8px 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .garantia-detalles .check {
+            color: var(--verde);
+        }
+
+        .garantia-cierre {
+            font-weight: 600;
+            color: var(--negro);
+            font-size: 1.1rem;
+            margin: 30px 0;
+        }
+
+        /* INVERSIÓN */
+        .inversion {
+            background: linear-gradient(135deg, #0066CC 0%, #004999 100%);
+            color: var(--blanco);
+        }
+
+        .inversion h2 {
+            color: var(--blanco);
+        }
+
+        .pricing-card {
+            background: var(--blanco);
+            color: var(--negro);
+            max-width: 450px;
+            margin: 0 auto;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+
+        .pricing-badge {
+            background: var(--verde);
+            color: var(--blanco);
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        .pricing-title {
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+            color: var(--negro);
+        }
+
+        .pricing-precio {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--azul);
+            margin-bottom: 5px;
+        }
+
+        .pricing-periodo {
+            color: var(--gris);
+            margin-bottom: 20px;
+        }
+
+        .pricing-adspend {
+            background: var(--gris-light);
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            font-size: 0.95rem;
+        }
+
+        .pricing-features {
+            list-style: none;
+            text-align: left;
+            margin-bottom: 30px;
+        }
+
+        .pricing-features li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .pricing-features li:last-child {
+            border-bottom: none;
+        }
+
+        .pricing-features .check {
+            color: var(--verde);
+        }
+
+        .pricing-nota {
+            font-size: 0.85rem;
+            color: var(--gris);
+            margin-top: 20px;
+            text-align: left;
+            line-height: 1.5;
+        }
+
+        /* FAQ */
+        .faq {
+            background: var(--gris-light);
+        }
+
+        .faq-list {
+            max-width: 750px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--blanco);
+            border-radius: 8px;
+            margin-bottom: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .faq-question {
+            width: 100%;
+            padding: 20px 25px;
+            background: var(--blanco);
+            border: none;
+            text-align: left;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            transition: background 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background: #fafafa;
+        }
+
+        .faq-icon {
+            font-size: 1.5rem;
+            color: var(--azul);
+            transition: transform 0.3s ease;
+            flex-shrink: 0;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+
+        .faq-answer-content {
+            padding: 0 25px 20px;
+            color: var(--gris);
+            line-height: 1.7;
+        }
+
+        /* FORMULARIO */
+        .formulario {
+            background: var(--blanco);
+        }
+
+        .formulario h2 {
+            color: var(--azul);
+        }
+
+        .form-intro {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+
+        .form-intro p {
+            margin-bottom: 15px;
+            color: var(--gris);
+        }
+
+        .form-intro ul {
+            list-style: none;
+            text-align: left;
+            display: inline-block;
+        }
+
+        .form-intro li {
+            padding: 5px 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .form-intro .check {
+            color: var(--verde);
+        }
+
+        .form-container {
+            max-width: 500px;
+            margin: 0 auto;
+            background: var(--gris-light);
+            padding: 40px;
+            border-radius: 16px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px 16px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-family: inherit;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--azul);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .form-group .error {
+            color: var(--rojo);
+            font-size: 0.85rem;
+            margin-top: 5px;
+            display: none;
+        }
+
+        .form-group.has-error input,
+        .form-group.has-error select,
+        .form-group.has-error textarea {
+            border-color: var(--rojo);
+        }
+
+        .form-group.has-error .error {
+            display: block;
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 18px;
+            font-size: 1.1rem;
+        }
+
+        .form-nota {
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--gris);
+            margin-top: 20px;
+        }
+
+        .form-success {
+            display: none;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .form-success .icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+
+        .form-success h3 {
+            color: var(--verde-dark);
+            margin-bottom: 15px;
+        }
+
+        .form-success p {
+            color: var(--gris);
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--negro);
+            color: var(--gris);
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            section {
+                padding: 50px 0;
+            }
+
+            .btn {
+                display: block;
+                width: 100%;
+                padding: 16px 20px;
+            }
+
+            .hero {
+                padding: 60px 0 50px;
+            }
+
+            .trust-badges {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .dolor-item {
+                padding: 15px;
+            }
+
+            .paso-card {
+                padding: 25px 20px;
+            }
+
+            .pricing-card {
+                padding: 30px 25px;
+            }
+
+            .pricing-precio {
+                font-size: 2.5rem;
+            }
+
+            .form-container {
+                padding: 30px 20px;
+            }
+
+            .incluye-grid {
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <h1>¿Cansado de Depender de Referencias y Tener Tu Consultorio Vacío?</h1>
+            <div class="hero-subheadline">
+                <p>Ayudamos a traumatólogos en práctica privada a conseguir <strong>20-30 pacientes nuevos cada mes</strong> con Meta Ads (Facebook/Instagram).</p>
+                <p style="margin-top: 15px;">
+                    Sin community managers que venden likes.<br>
+                    Sin videos educativos que nadie ve.<br>
+                    Solo pacientes <strong>REALES</strong> con nombre, teléfono y dolor específico.
+                </p>
+            </div>
+            <a href="#formulario" class="btn btn-azul">AGENDAR LLAMADA GRATIS 15 MIN →</a>
+            <div class="trust-badges">
+                <span class="trust-badge"><span class="check">✓</span> Especialistas en Meta Ads para médicos</span>
+                <span class="trust-badge"><span class="check">✓</span> Garantía de 12 consultas en 60 días</span>
+                <span class="trust-badge"><span class="check">✓</span> Cumplimiento COFEPRIS incluido</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROBLEMA -->
+    <section class="problema">
+        <div class="container">
+            <h2>¿Te Sientes Identificado con Esto?</h2>
+            <div class="dolor-list">
+                <div class="dolor-item">
+                    <span class="x">✗</span>
+                    <p>El 80% de tus pacientes vienen porque otros doctores los refieren (y vives con ansiedad de que dejen de mandártelos)</p>
+                </div>
+                <div class="dolor-item">
+                    <span class="x">✗</span>
+                    <p>Tu consultorio está vacío y pierdes $50,000 pesos al mes en espacios que pudieron estar llenos</p>
+                </div>
+                <div class="dolor-item">
+                    <span class="x">✗</span>
+                    <p>Ya gastaste $50,000-$70,000 en agencias que prometieron pacientes pero solo te dieron likes y 0 consultas reales</p>
+                </div>
+                <div class="dolor-item">
+                    <span class="x">✗</span>
+                    <p>Tienes 15 años de experiencia pero doctores más jóvenes tienen consultorio lleno porque hacen marketing digital</p>
+                </div>
+                <div class="dolor-item">
+                    <span class="x">✗</span>
+                    <p>Pagas $2,800 al mes en Doctoralia y otros servicios pero no sabes si realmente funcionan</p>
+                </div>
+                <div class="dolor-item">
+                    <span class="x">✗</span>
+                    <p>No entiendes de Facebook Ads, píxeles ni tecnología y necesitas que alguien haga TODO por ti</p>
+                </div>
+                <div class="dolor-item">
+                    <span class="x">✗</span>
+                    <p>Quieres dejar el IMSS pero necesitas $80,000 pesos más al mes para poder renunciar</p>
+                </div>
+            </div>
+            <p class="problema-cierre">Si te identificaste con al menos 2 de estos puntos, esta solución es para ti.</p>
+        </div>
+    </section>
+
+    <!-- SOLUCIÓN -->
+    <section class="solucion">
+        <div class="container">
+            <h2>La Solución: Meta Ads para Traumatólogos</h2>
+            <div class="solucion-text">
+                <p>Mientras otras agencias te venden "presencia en redes" y contenido orgánico que nadie ve...</p>
+                <p><strong>Nosotros te traemos PACIENTES REALES que llegan directo a tu consultorio.</strong></p>
+                <p>¿Cómo?</p>
+                <p>Con anuncios altamente segmentados en Facebook e Instagram dirigidos a personas en tu zona con dolor específico (rodilla, hombro, espalda, pie) que <strong>AHORA MISMO</strong> están buscando traumatólogo.</p>
+            </div>
+            <div class="diagrama">
+                <div class="diagrama-paso">
+                    <span class="emoji">1️⃣</span>
+                    Creamos anuncios
+                </div>
+                <span class="diagrama-flecha">→</span>
+                <div class="diagrama-paso">
+                    <span class="emoji">2️⃣</span>
+                    Persona con dolor los ve
+                </div>
+                <span class="diagrama-flecha">→</span>
+                <div class="diagrama-paso">
+                    <span class="emoji">3️⃣</span>
+                    Llena formulario
+                </div>
+                <span class="diagrama-flecha">→</span>
+                <div class="diagrama-paso">
+                    <span class="emoji">4️⃣</span>
+                    Recibes lead en WhatsApp
+                </div>
+                <span class="diagrama-flecha">→</span>
+                <div class="diagrama-paso">
+                    <span class="emoji">5️⃣</span>
+                    Llamas y agenda
+                </div>
+                <span class="diagrama-flecha">→</span>
+                <div class="diagrama-paso">
+                    <span class="emoji">6️⃣</span>
+                    Llega a consulta
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CÓMO FUNCIONA -->
+    <section class="como-funciona">
+        <div class="container">
+            <h2>Cómo Funciona (Sin Que Tú Hagas Nada)</h2>
+            <div class="pasos-grid">
+                <div class="paso-card">
+                    <h3><span class="emoji">📋</span> PASO 1: Setup Completo (Semanas 1-2)</h3>
+                    <ul>
+                        <li>Analizamos tu consultorio, servicios y zona</li>
+                        <li>Definimos a tu paciente ideal</li>
+                        <li>Creamos estrategia de anuncios</li>
+                        <li>Lanzamos campañas en Meta</li>
+                    </ul>
+                </div>
+                <div class="paso-card">
+                    <h3><span class="emoji">📱</span> PASO 2: Leads Empiezan a Llegar (Semana 3+)</h3>
+                    <ul>
+                        <li>Personas con dolor ven tu anuncio</li>
+                        <li>Llenan formulario con nombre + teléfono + dolor</li>
+                        <li>Recibes notificación en WhatsApp en menos de 5 min</li>
+                        <li>Tú o tu recepcionista los llaman con nuestros scripts</li>
+                    </ul>
+                </div>
+                <div class="paso-card">
+                    <h3><span class="emoji">📊</span> PASO 3: Optimización Continua</h3>
+                    <ul>
+                        <li>Monitoreamos resultados semanalmente</li>
+                        <li>Optimizamos anuncios según qué funciona mejor</li>
+                        <li>Escalamos campañas ganadoras</li>
+                        <li>Pausamos lo que no convierte</li>
+                    </ul>
+                </div>
+                <div class="paso-card">
+                    <h3><span class="emoji">✅</span> PASO 4: Resultados</h3>
+                    <ul>
+                        <li>20-30 leads calificados cada mes</li>
+                        <li>12-18 consultas agendadas (con buen seguimiento)</li>
+                        <li>2-4 cirugías adicionales al mes</li>
+                        <li>ROI de 3X a 5X tu inversión</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUÉ INCLUYE -->
+    <section class="que-incluye">
+        <div class="container">
+            <h2>Qué Incluye el Servicio</h2>
+            <div class="incluye-grid">
+                <div class="incluye-si">
+                    <h3>✅ Lo que SÍ incluye</h3>
+                    <ul class="incluye-list">
+                        <li><span class="icon">✅</span> Setup completo de Meta Ads (Facebook + Instagram)</li>
+                        <li><span class="icon">✅</span> 3-5 campañas segmentadas por dolor/patología</li>
+                        <li><span class="icon">✅</span> Creativos profesionales (imágenes + copy)</li>
+                        <li><span class="icon">✅</span> Formularios Lead Ads optimizados</li>
+                        <li><span class="icon">✅</span> Integración WhatsApp Business</li>
+                        <li><span class="icon">✅</span> Scripts de cierre para tu recepcionista</li>
+                        <li><span class="icon">✅</span> Sistema de rastreo de consultas</li>
+                        <li><span class="icon">✅</span> Reportes semanales (leads → consultas)</li>
+                        <li><span class="icon">✅</span> Optimización continua de campañas</li>
+                        <li><span class="icon">✅</span> Soporte vía WhatsApp</li>
+                        <li><span class="icon">✅</span> Cumplimiento COFEPRIS incluido</li>
+                    </ul>
+                </div>
+                <div class="incluye-no">
+                    <h3>❌ Lo que NO incluye</h3>
+                    <ul class="incluye-list">
+                        <li><span class="icon">❌</span> NO vendemos likes o seguidores</li>
+                        <li><span class="icon">❌</span> NO hacemos contenido orgánico</li>
+                        <li><span class="icon">❌</span> NO te pedimos que aprendas marketing</li>
+                        <li><span class="icon">❌</span> NO agendamos las citas (tú o tu recepcionista cierran)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GARANTÍA -->
+    <section class="garantia">
+        <div class="container">
+            <div class="garantia-content">
+                <div class="garantia-badge">🛡️</div>
+                <h2>GARANTÍA DE RESULTADOS</h2>
+                <div class="garantia-box">
+                    <p>Si en los primeros 60 días no te llevamos mínimo 12 consultas desde nuestros anuncios, te devolvemos el 50% del segundo mes.</p>
+                </div>
+                <div class="garantia-detalles">
+                    <h4>¿Qué significa esto?</h4>
+                    <ul>
+                        <li><span class="check">✓</span> 12 consultas REALES agendadas desde Meta Ads</li>
+                        <li><span class="check">✓</span> Rastreables (sabemos que vinieron de nuestros anuncios)</li>
+                        <li><span class="check">✓</span> En 60 días desde que lanzamos campañas</li>
+                        <li><span class="check">✓</span> Si no llegamos, te devolvemos $6,499 pesos</li>
+                    </ul>
+                </div>
+                <p class="garantia-cierre">
+                    Sin letra chiquita.<br>
+                    Sin excusas.<br>
+                    O funciona, o recuperas tu dinero.
+                </p>
+                <a href="#formulario" class="btn btn-azul">QUIERO LA GARANTÍA - AGENDAR LLAMADA →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- INVERSIÓN -->
+    <section class="inversion">
+        <div class="container">
+            <h2>Inversión</h2>
+            <div class="pricing-card">
+                <span class="pricing-badge">PROGRAMA PILOTO 90 DÍAS</span>
+                <p class="pricing-title">(Primeros 3 traumatólogos)</p>
+                <div class="pricing-precio">$12,999 MXN</div>
+                <div class="pricing-periodo">/mes (30% descuento vs. estándar)</div>
+                <div class="pricing-adspend">
+                    <strong>+ Ad Spend: $12,000-15,000/mes</strong><br>
+                    <small>(lo invierte el doctor directo a Meta)</small>
+                </div>
+                <ul class="pricing-features">
+                    <li><span class="check">✓</span> Garantía: 12 consultas o 50% segundo mes de vuelta</li>
+                    <li><span class="check">✓</span> Después subes a $18,500 o cancelas sin penalidad</li>
+                </ul>
+                <a href="#formulario" class="btn btn-verde">APARTAR MI LUGAR →</a>
+                <p class="pricing-nota">*El ad spend es el presupuesto que Meta (Facebook) cobra por mostrar tus anuncios. Lo pagas directo a Meta, no a nosotros. Nosotros solo cobramos $12,999/mes por crear, gestionar y optimizar todas tus campañas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container">
+            <h2>Preguntas Frecuentes</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Qué pasa si no sé hacer marketing digital?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            No necesitas saber nada. Nosotros hacemos TODO. Tú solo recibes leads con nombre + teléfono + dolor, los llamas y agendan.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Cómo sé que los pacientes vienen de sus anuncios?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Implementamos sistema de rastreo. Cada lead tiene origen rastreable. Sabes exactamente de dónde vino cada consulta.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Ya probé agencias antes y no funcionó, por qué ustedes sí?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Por eso tenemos garantía. Si no te traemos 12 consultas en 60 días, te devolvemos 50% del mes 2. Otras agencias no tienen garantía porque no confían en sus resultados.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Qué pasa si COFEPRIS me multa por los anuncios?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Todos nuestros anuncios cumplen regulación COFEPRIS. Incluimos cédula profesional, evitamos claims prohibidos, y seguimos lineamientos médicos. Zero riesgo.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Cuánto tiempo toma ver resultados?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Semanas 1-2: setup. Semana 3: primeros leads. Semanas 4-8: optimización + volumen. Día 60: deberías tener 12+ consultas desde ads.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Tengo que grabar videos o hacer TikToks?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            NO. Nosotros creamos todo el contenido. Si necesitamos algo tuyo, te damos guion y es máximo 30 segundos.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULARIO -->
+    <section class="formulario" id="formulario">
+        <div class="container">
+            <h2>Agenda Tu Llamada Gratis de 15 Minutos</h2>
+            <div class="form-intro">
+                <p>En esta llamada vamos a:</p>
+                <ul>
+                    <li><span class="check">✓</span> Analizar tu situación actual</li>
+                    <li><span class="check">✓</span> Mostrar exactamente cómo funciona el sistema</li>
+                    <li><span class="check">✓</span> Ver si es buena opción para tu consultorio</li>
+                </ul>
+            </div>
+            <div class="form-container">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo *</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                        <span class="error">Por favor ingresa tu nombre</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono WhatsApp *</label>
+                        <input type="tel" id="telefono" name="telefono" required placeholder="Ej: 55 1234 5678">
+                        <span class="error">Por favor ingresa tu número de WhatsApp</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="ciudad">Ciudad *</label>
+                        <input type="text" id="ciudad" name="ciudad" required placeholder="Ej: Guadalajara, Jalisco">
+                        <span class="error">Por favor ingresa tu ciudad</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="consultas">Consultas actuales al mes</label>
+                        <select id="consultas" name="consultas">
+                            <option value="">Selecciona una opción</option>
+                            <option value="0-20">0 - 20 consultas</option>
+                            <option value="20-40">20 - 40 consultas</option>
+                            <option value="40-60">40 - 60 consultas</option>
+                            <option value="60+">60+ consultas</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="frustracion">¿Cuál es tu mayor frustración ahora?</label>
+                        <textarea id="frustracion" name="frustracion" placeholder="Cuéntanos brevemente qué te gustaría resolver..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-verde form-submit">AGENDAR MI LLAMADA AHORA →</button>
+                </form>
+                <div class="form-success" id="formSuccess">
+                    <div class="icon">✅</div>
+                    <h3>¡Gracias por tu interés!</h3>
+                    <p>Recibimos tu información. Te contactaremos por WhatsApp en las próximas 24 horas para agendar tu llamada.</p>
+                </div>
+                <p class="form-nota">Sin compromiso. Sin presión. Solo 15 minutos para ver si podemos ayudarte.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>© 2026 Meta Ads para Traumatólogos - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', () => {
+                const faqItem = button.parentElement;
+                const isActive = faqItem.classList.contains('active');
+
+                // Close all other FAQs
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    item.classList.remove('active');
+                });
+
+                // Toggle current FAQ
+                if (!isActive) {
+                    faqItem.classList.add('active');
+                }
+            });
+        });
+
+        // Form Validation and Submission
+        const form = document.getElementById('contactForm');
+        const formSuccess = document.getElementById('formSuccess');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            let isValid = true;
+
+            // Validate required fields
+            const requiredFields = ['nombre', 'telefono', 'ciudad'];
+
+            requiredFields.forEach(fieldId => {
+                const field = document.getElementById(fieldId);
+                const formGroup = field.parentElement;
+
+                if (!field.value.trim()) {
+                    formGroup.classList.add('has-error');
+                    isValid = false;
+                } else {
+                    formGroup.classList.remove('has-error');
+                }
+            });
+
+            // Validate phone number (basic validation)
+            const telefono = document.getElementById('telefono');
+            const telefonoValue = telefono.value.replace(/\D/g, '');
+            if (telefonoValue.length < 10) {
+                telefono.parentElement.classList.add('has-error');
+                telefono.parentElement.querySelector('.error').textContent = 'Por favor ingresa un número válido de 10 dígitos';
+                isValid = false;
+            }
+
+            if (isValid) {
+                // Here you would normally send the form data to a server
+                // For now, we'll just show the success message
+                form.style.display = 'none';
+                formSuccess.style.display = 'block';
+
+                // Log form data (in production, send to server)
+                const formData = new FormData(form);
+                console.log('Form submitted:', Object.fromEntries(formData));
+            }
+        });
+
+        // Remove error state on input
+        document.querySelectorAll('.form-group input, .form-group textarea, .form-group select').forEach(input => {
+            input.addEventListener('input', () => {
+                input.parentElement.classList.remove('has-error');
+            });
+        });
+
+        // Smooth scroll for anchor links (polyfill for older browsers)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
